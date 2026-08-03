@@ -1,4 +1,4 @@
-sudo tee /etc/systemd/system/disable-offload.service << 'EOF'
+`sudo tee /etc/systemd/system/disable-offload.service << 'EOF'
 [Unit]
 Description=Disable NIC offloading (Hyper-V netvsc packet loss fix)
 After=network.target
@@ -10,4 +10,4 @@ RemainAfterExit=yes
 
 [Install]
 WantedBy=multi-user.target
-EOF
+EOF`
